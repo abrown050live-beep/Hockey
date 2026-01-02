@@ -8,6 +8,7 @@ import Payment from "./pages/Payment";
 import PaymentSuccess from "./pages/PaymentSuccess";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
+import Attendance from "./pages/Attendance";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 
@@ -25,6 +26,7 @@ function App() {
           <Route path="/payment/success" element={<PaymentSuccess />} />
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
+          <Route path="/admin/attendance" element={<Attendance />} />
         </Routes>
         <Footer />
       </BrowserRouter>
