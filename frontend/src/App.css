@@ -1,34 +1,76 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.btn-primary {
+  background: #00E055;
+  color: #0A1128;
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 1rem 2rem;
+  box-shadow: 4px 4px 0px 0px #0A1128;
+  transition: background-color 0.3s;
+  border: none;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.btn-primary:hover {
+  background: #00c24a;
 }
 
-.App-link {
-    color: #61dafb;
+.btn-secondary {
+  background: transparent;
+  border: 2px solid #0A1128;
+  color: #0A1128;
+  font-family: 'Anton', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 1rem 2rem;
+  transition: all 0.3s;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.btn-secondary:hover {
+  background: #0A1128;
+  color: white;
+}
+
+.card {
+  background: white;
+  border: 2px solid black;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s;
+}
+
+.card:hover {
+  box-shadow: 12px 12px 0px 0px rgba(0, 0, 0, 0.1);
+}
+
+.input-field {
+  height: 3rem;
+  border: 2px solid #e5e7eb;
+  background: #f9fafb;
+  padding: 0 1rem;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #00E055;
+}
+
+.textarea-field {
+  border: 2px solid #e5e7eb;
+  background: #f9fafb;
+  padding: 1rem;
+  width: 100%;
+  min-height: 100px;
+  transition: border-color 0.3s;
+  resize: vertical;
+}
+
+.textarea-field:focus {
+  outline: none;
+  border-color: #00E055;
 }
