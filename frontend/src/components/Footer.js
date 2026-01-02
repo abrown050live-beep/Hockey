@@ -8,15 +8,15 @@ const Footer = () => {
               Contact Us
             </h3>
             <p className="text-gray-300">Email: info@hockeyhonourable.com</p>
-            <p className="text-gray-300">Phone: +27 123 456 7890</p>
+            <p className="text-gray-300">Coach Fafa: 076 671 3244</p>
           </div>
 
           <div>
             <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
               Location
             </h3>
-            <p className="text-gray-300">123 Hockey Lane</p>
-            <p className="text-gray-300">Johannesburg, South Africa</p>
+            <p className="text-gray-300">Highschool Piet Retief</p>
+            <p className="text-gray-300">1 Mac Street, Piet Retief</p>
           </div>
 
           <div>
