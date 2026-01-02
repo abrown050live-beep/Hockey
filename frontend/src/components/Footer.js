@@ -1,0 +1,41 @@
+const Footer = () => {
+  return (
+    <footer className="bg-[#0A1128] text-white py-12 border-t-4 border-[#00E055]">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div>
+            <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
+              Contact Us
+            </h3>
+            <p className="text-gray-300">Email: info@hockeyhonourable.com</p>
+            <p className="text-gray-300">Phone: +27 123 456 7890</p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
+              Location
+            </h3>
+            <p className="text-gray-300">123 Hockey Lane</p>
+            <p className="text-gray-300">Johannesburg, South Africa</p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
+              Hours
+            </h3>
+            <p className="text-gray-300">Mon - Fri: 3:00 PM - 8:00 PM</p>
+            <p className="text-gray-300">Sat - Sun: 9:00 AM - 5:00 PM</p>
+          </div>
+        </div>
+
+        <div className="mt-8 pt-8 border-t border-[#00E055]/20 text-center">
+          <p className="text-gray-400">
+            © 2024 Thee Honourable Hockey Academy. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
