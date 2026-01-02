@@ -85,7 +85,7 @@ const Home = () => {
             Ready to Start Your Journey?
           </h2>
           <p className="text-lg mb-8 max-w-2xl mx-auto">
-            Join hundreds of young athletes who have transformed their game with us.
+            Join all of the young athletes who have transformed their game with us.
           </p>
           <Link
             to="/register"
