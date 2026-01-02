@@ -393,6 +393,75 @@ async def stripe_webhook(request: Request):
         logging.error(f"Webhook error: {str(e)}")
         raise HTTPException(400, str(e))
 
+# Attendance endpoints
+@api_router.post("/attendance", response_model=AttendanceRecord)
+async def create_attendance(attendance: AttendanceCreate, authorization: Optional[str] = Header(None)):
+    if not authorization or not authorization.startswith("Bearer "):
+        raise HTTPException(401, "Unauthorized")
+    
+    att_dict = attendance.model_dump()
+    att_obj = AttendanceRecord(**att_dict)
+    doc = att_obj.model_dump()
+    await db.attendance.insert_one(doc)
+    return att_obj
+
+@api_router.get("/attendance/{registration_id}", response_model=List[AttendanceRecord])
+async def get_attendance(registration_id: str):
+    records = await db.attendance.find(
+        {"registration_id": registration_id},
+        {"_id": 0}
+    ).sort("date", -1).to_list(1000)
+    return records
+
+@api_router.get("/attendance/stats/{registration_id}", response_model=AttendanceStats)
+async def get_attendance_stats(registration_id: str):
+    records = await db.attendance.find(
+        {"registration_id": registration_id},
+        {"_id": 0}
+    ).to_list(1000)
+    
+    if not records:
+        registration = await db.registrations.find_one({"id": registration_id}, {"_id": 0})
+        if not registration:
+            raise HTTPException(404, "Registration not found")
+        
+        return AttendanceStats(
+            registration_id=registration_id,
+            child_name=f"{registration['child']['name']} {registration['child']['surname']}",
+            total_sessions=0,
+            present=0,
+            absent=0,
+            late=0,
+            attendance_rate=0.0
+        )
+    
+    total = len(records)
+    present = len([r for r in records if r["status"] == "present"])
+    absent = len([r for r in records if r["status"] == "absent"])
+    late = len([r for r in records if r["status"] == "late"])
+    
+    attendance_rate = (present / total * 100) if total > 0 else 0.0
+    
+    return AttendanceStats(
+        registration_id=registration_id,
+        child_name=records[0]["child_name"],
+        total_sessions=total,
+        present=present,
+        absent=absent,
+        late=late,
+        attendance_rate=round(attendance_rate, 2)
+    )
+
+@api_router.delete("/attendance/{attendance_id}")
+async def delete_attendance(attendance_id: str, authorization: Optional[str] = Header(None)):
+    if not authorization or not authorization.startswith("Bearer "):
+        raise HTTPException(401, "Unauthorized")
+    
+    result = await db.attendance.delete_one({"id": attendance_id})
+    if result.deleted_count == 0:
+        raise HTTPException(404, "Attendance record not found")
+    return {"message": "Attendance record deleted"}
+
 # Include router
 app.include_router(api_router)
 
