@@ -17,7 +17,7 @@ const Home = () => {
             <span className="text-[#00E055]">Shape Futures.</span>
           </h1>
           <p className="text-lg sm:text-xl max-w-2xl mb-8 font-manrope">
-            South Africa's premier hockey academy for young athletes. Professional
+            Piet Retief's premier hockey academy for young athletes. Professional
             coaching, world-class facilities, and a commitment to excellence.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
