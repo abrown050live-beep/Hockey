@@ -1,0 +1,116 @@
+{
+  "brand_identity": {
+    "name": "Thee Honourable Hockey Academy",
+    "archetype": "Electric & Swiss",
+    "tone": "Energetic, Bold, Trustworthy, Professional",
+    "design_principles": [
+      "Fusion: Sports Energy x Swiss Precision",
+      "Emotion: Confidence and Growth",
+      "Content: Action-oriented photography",
+      "Contrast: High contrast (Neon Green vs Deep Navy)"
+    ]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Anton, sans-serif",
+      "weight": "400",
+      "letter_spacing": "tracking-wide",
+      "transform": "uppercase",
+      "usage": "Main headers, Hero sections, Section titles"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weight": "400",
+      "usage": "Paragraphs, UI elements, Form labels"
+    },
+    "google_fonts_import": "https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;700&display=swap"
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "name": "Neon Turf",
+        "hex": "#00E055",
+        "tailwind": "bg-[#00E055] text-black"
+      },
+      "secondary": {
+        "name": "Deep Navy",
+        "hex": "#0A1128",
+        "tailwind": "bg-[#0A1128] text-white"
+      },
+      "accent": {
+        "name": "Signal White",
+        "hex": "#FFFFFF",
+        "tailwind": "bg-white text-black"
+      },
+      "neutral": {
+        "name": "Carbon Grey",
+        "hex": "#1A1A1A",
+        "tailwind": "bg-[#1A1A1A]"
+      }
+    },
+    "backgrounds": {
+      "light": "bg-white",
+      "dark": "bg-[#0A1128]",
+      "section_alt": "bg-gray-50"
+    },
+    "text": {
+      "primary": "text-[#0A1128]",
+      "secondary": "text-gray-600",
+      "inverse": "text-white",
+      "highlight": "text-[#00E055]"
+    }
+  },
+  "visual_enhancers": {
+    "borders": "border-2 border-black/5",
+    "shadows": "shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]",
+    "radius": "rounded-none",
+    "textures": "Use subtle noise overlay on dark sections",
+    "gradients": "No gradients. Solid, bold colors only."
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-20 md:py-32",
+    "grid_system": {
+      "gallery": "grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-[300px]",
+      "features": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#00E055] text-[#0A1128] font-anton uppercase tracking-wider px-8 py-4 hover:bg-[#00c24a] transition-colors shadow-[4px_4px_0px_0px_#0A1128]",
+      "secondary": "bg-transparent border-2 border-[#0A1128] text-[#0A1128] font-anton uppercase tracking-wider px-8 py-4 hover:bg-[#0A1128] hover:text-white transition-colors"
+    },
+    "cards": {
+      "style": "bg-white border-2 border-black p-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)] hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,0.1)] transition-shadow",
+      "usage": "Program details, Pricing, Testimonials"
+    },
+    "inputs": {
+      "style": "h-12 border-2 border-gray-200 focus:border-[#00E055] focus:ring-0 rounded-none bg-gray-50"
+    }
+  },
+  "image_urls": {
+    "hero_bg": "https://images.pexels.com/photos/31519273/pexels-photo-31519273.jpeg",
+    "turf_texture": "https://images.pexels.com/photos/413195/pexels-photo-413195.jpeg",
+    "kids_playing": "https://images.pexels.com/photos/3698146/pexels-photo-3698146.jpeg",
+    "coach_teaching": "https://images.unsplash.com/photo-1632570700553-2ee85fe474d9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxzcG9ydHMlMjBjb2FjaCUyMHRlYWNoaW5nJTIwa2lkcyUyMGhvY2tleXxlbnwwfHx8fDE3NjczMzI2NzN8MA&ixlib=rb-4.1.0&q=85",
+    "hockey_gear": "https://images.unsplash.com/photo-1679226315427-236ab9857365?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1ODB8MHwxfHNlYXJjaHwyfHxmaWVsZCUyMGhvY2tleSUyMHN0aWNrJTIwYmFsbCUyMGNsb3NlJTIwdXB8ZW58MHx8fHwxNzY3MzMyNjg0fDA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": [
+    "Use 'Anton' font for all headings. It is critical for the bold, sporty look.",
+    "Implement the 'Neo-Brutalist' shadow style (hard shadows, no blur) for buttons and cards.",
+    "The primary green (#00E055) should be used for High-Priority CTAs and accents only. Do not overuse.",
+    "Registration forms must be clean and legible. Use the 'Manrope' font for all form inputs.",
+    "For the Gallery, use a masonry layout or the 'Tetris' grid defined in the persona.",
+    "Ensure the 'Admin' section is functional but keeps the branding (don't revert to default dashboard styles).",
+    "Use the provided image URLs for specific sections. If an image feels wrong, use the 'turf_texture' as a fallback background.",
+    "Create a 'Programs' page that looks like a sports schedule or trading card stats.",
+    "Payment integration (Stripe) should be seamless. Style the payment form to match the rest of the app."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients. This brand is about solid, bold conviction.",
+    "Do not use rounded corners > 4px. Keep it sharp.",
+    "Always add hover states to interactive elements.",
+    "Ensure mobile responsiveness. The 'Anton' headers must scale down gracefully on mobile.",
+    "Use 'data-testid' for all interactive elements."
+  ]
+}
