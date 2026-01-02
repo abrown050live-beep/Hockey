@@ -49,7 +49,7 @@ const Programs = () => {
 
       <section className="py-20" data-testid="programs-list">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {programs.map((program) => (
               <div
                 key={program.id}
@@ -58,7 +58,7 @@ const Programs = () => {
               >
                 <div className="mb-4">
                   <span className="inline-block bg-[#00E055] text-[#0A1128] font-anton uppercase text-sm px-4 py-1">
-                    {program.type}
+                    {program.type === "one_on_one" ? "1-ON-1" : program.type}
                   </span>
                 </div>
                 <h2 className="text-2xl font-anton uppercase mb-3">
