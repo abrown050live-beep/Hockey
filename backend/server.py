@@ -135,7 +135,8 @@ class AttendanceStats(BaseModel):
 
 # Fixed packages
 PACKAGES = {
-    "monthly": 800.00
+    "group": 650.00,
+    "one_on_one": 850.00
 }
 
 # Routes
