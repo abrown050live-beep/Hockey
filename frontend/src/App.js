@@ -9,6 +9,7 @@ import PaymentSuccess from "./pages/PaymentSuccess";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
 import Attendance from "./pages/Attendance";
+import InstallGuide from "./pages/InstallGuide";
 import Navigation from "./components/Navigation";
 import Footer from "./components/Footer";
 
@@ -27,6 +28,7 @@ function App() {
           <Route path="/admin/login" element={<AdminLogin />} />
           <Route path="/admin/dashboard" element={<AdminDashboard />} />
           <Route path="/admin/attendance" element={<Attendance />} />
+          <Route path="/install-guide" element={<InstallGuide />} />
         </Routes>
         <Footer />
       </BrowserRouter>
