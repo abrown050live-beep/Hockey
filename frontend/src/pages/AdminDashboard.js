@@ -105,13 +105,22 @@ const AdminDashboard = () => {
           <h1 className="text-3xl font-anton uppercase tracking-wide">
             Admin Dashboard
           </h1>
-          <button
-            onClick={handleLogout}
-            data-testid="admin-logout-button"
-            className="bg-[#00E055] text-[#0A1128] font-anton uppercase px-6 py-2 hover:bg-[#00c24a] transition-colors"
-          >
-            Logout
-          </button>
+          <div className="flex gap-4">
+            <button
+              onClick={() => navigate("/admin/attendance")}
+              data-testid="admin-attendance-button"
+              className="bg-[#00E055] text-[#0A1128] font-anton uppercase px-6 py-2 hover:bg-[#00c24a] transition-colors"
+            >
+              Attendance
+            </button>
+            <button
+              onClick={handleLogout}
+              data-testid="admin-logout-button"
+              className="bg-transparent border-2 border-white text-white font-anton uppercase px-6 py-2 hover:bg-white hover:text-[#0A1128] transition-colors"
+            >
+              Logout
+            </button>
+          </div>
         </div>
       </section>
 
