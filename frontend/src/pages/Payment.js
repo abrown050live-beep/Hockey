@@ -10,7 +10,7 @@ const Payment = () => {
   const navigate = useNavigate();
   const [loading, setLoading] = useState(false);
   const [registrationId, setRegistrationId] = useState("");
-  const [selectedPackage, setSelectedPackage] = useState("monthly");
+  const [selectedPackage, setSelectedPackage] = useState("group");
   const [programs, setPrograms] = useState([]);
 
   useEffect(() => {
