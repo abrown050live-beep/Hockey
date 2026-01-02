@@ -239,7 +239,7 @@ const Payment = () => {
                 <strong>Example:</strong> Alice Johnson January
               </p>
               <p className="text-xs text-gray-500 mt-4">
-                After making the payment, please contact Coach Fafa on 076 671 3244 to confirm your payment.
+                After making the payment, please Whatsapp the pop to Coach Fafa on 076 671 3244.
               </p>
             </div>
           </div>
