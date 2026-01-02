@@ -58,7 +58,8 @@ const Payment = () => {
     }
   };
 
-  const monthlyProgram = programs.find((p) => p.type === "monthly");
+  const groupProgram = programs.find((p) => p.type === "group");
+  const oneOnOneProgram = programs.find((p) => p.type === "one_on_one");
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -71,7 +72,7 @@ const Payment = () => {
             Complete Payment
           </h1>
           <p className="text-lg sm:text-xl max-w-2xl">
-            Proceed to secure checkout for your monthly training program.
+            Select your preferred training program and proceed to checkout.
           </p>
         </div>
       </section>
@@ -79,39 +80,100 @@ const Payment = () => {
       <section className="py-20" data-testid="payment-options">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border-2 border-black p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)] mb-8">
-            <h2 className="text-2xl font-anton uppercase mb-6">Monthly Training Program</h2>
+            <h2 className="text-2xl font-anton uppercase mb-6">Select Training Program</h2>
 
-            {monthlyProgram && (
-              <div
-                data-testid="payment-option-monthly"
-                className="p-6 border-2 border-[#00E055] bg-[#00E055]/10 mb-6"
-              >
-                <div className="flex justify-between items-start mb-4">
-                  <div>
-                    <h3 className="text-xl font-anton uppercase mb-2">
-                      {monthlyProgram.title}
-                    </h3>
-                    <p className="text-gray-600 text-sm mb-3">
-                      {monthlyProgram.description}
-                    </p>
-                  </div>
-                  <div className="text-right">
-                    <div className="text-3xl font-anton text-[#0A1128]">
-                      R{monthlyProgram.price.toFixed(2)}
+            <div className="space-y-4 mb-8">
+              {groupProgram && (
+                <div
+                  data-testid="payment-option-group"
+                  onClick={() => setSelectedPackage("group")}
+                  className={`p-6 border-2 cursor-pointer transition-all ${
+                    selectedPackage === "group"
+                      ? "border-[#00E055] bg-[#00E055]/10"
+                      : "border-gray-300 hover:border-[#00E055]/50"
+                  }`}
+                >
+                  <div className="flex justify-between items-start">
+                    <div className="flex items-start flex-1">
+                      <input
+                        type="radio"
+                        name="package"
+                        value="group"
+                        checked={selectedPackage === "group"}
+                        onChange={(e) => setSelectedPackage(e.target.value)}
+                        className="mt-1 mr-3"
+                      />
+                      <div className="flex-1">
+                        <h3 className="text-xl font-anton uppercase mb-2">
+                          {groupProgram.title}
+                        </h3>
+                        <p className="text-gray-600 text-sm mb-3">
+                          {groupProgram.description}
+                        </p>
+                        <ul className="text-sm text-gray-600 space-y-1">
+                          {groupProgram.features.slice(0, 3).map((feature, index) => (
+                            <li key={index}>✓ {feature}</li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
-                    <div className="text-sm text-gray-500">per month</div>
+                    <div className="text-right ml-4">
+                      <div className="text-2xl font-anton text-[#0A1128]">
+                        R{groupProgram.price.toFixed(2)}
+                      </div>
+                      <div className="text-sm text-gray-500">per month</div>
+                    </div>
                   </div>
                 </div>
-                <ul className="text-sm text-gray-600 space-y-2 mb-4">
-                  {monthlyProgram.features.map((feature, index) => (
-                    <li key={index} className="flex items-start">
-                      <span className="text-[#00E055] mr-2">✓</span>
-                      <span>{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            )}
+              )}
+
+              {oneOnOneProgram && (
+                <div
+                  data-testid="payment-option-one-on-one"
+                  onClick={() => setSelectedPackage("one_on_one")}
+                  className={`p-6 border-2 cursor-pointer transition-all relative ${
+                    selectedPackage === "one_on_one"
+                      ? "border-[#00E055] bg-[#00E055]/10"
+                      : "border-gray-300 hover:border-[#00E055]/50"
+                  }`}
+                >
+                  <div className="absolute top-0 right-0 bg-[#00E055] text-[#0A1128] px-3 py-1 text-xs font-anton uppercase">
+                    PERSONALIZED
+                  </div>
+                  <div className="flex justify-between items-start">
+                    <div className="flex items-start flex-1">
+                      <input
+                        type="radio"
+                        name="package"
+                        value="one_on_one"
+                        checked={selectedPackage === "one_on_one"}
+                        onChange={(e) => setSelectedPackage(e.target.value)}
+                        className="mt-1 mr-3"
+                      />
+                      <div className="flex-1">
+                        <h3 className="text-xl font-anton uppercase mb-2">
+                          {oneOnOneProgram.title}
+                        </h3>
+                        <p className="text-gray-600 text-sm mb-3">
+                          {oneOnOneProgram.description}
+                        </p>
+                        <ul className="text-sm text-gray-600 space-y-1">
+                          {oneOnOneProgram.features.slice(0, 3).map((feature, index) => (
+                            <li key={index}>✓ {feature}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                    <div className="text-right ml-4">
+                      <div className="text-2xl font-anton text-[#0A1128]">
+                        R{oneOnOneProgram.price.toFixed(2)}
+                      </div>
+                      <div className="text-sm text-gray-500">per month</div>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
 
             <button
               onClick={handlePayment}
