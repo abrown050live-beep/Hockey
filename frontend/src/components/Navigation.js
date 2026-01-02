@@ -19,7 +19,12 @@ const Navigation = () => {
     <nav className="bg-[#0A1128] border-b-4 border-[#00E055]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          <Link to="/" className="flex items-center" data-testid="nav-logo-link">
+          <Link to="/" className="flex items-center gap-3" data-testid="nav-logo-link">
+            <img 
+              src="https://customer-assets.emergentagent.com/job_hockey-training-1/artifacts/0la61m6f_IMG-20251230-WA0011.jpg" 
+              alt="Thee Honourable Hockey Academy Logo" 
+              className="h-14 w-14 object-contain"
+            />
             <h1 className="text-white text-xl sm:text-2xl font-anton uppercase tracking-wider">
               Thee Honourable Hockey Academy
             </h1>
