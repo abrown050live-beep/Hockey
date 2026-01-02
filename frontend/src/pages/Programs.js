@@ -49,7 +49,7 @@ const Programs = () => {
 
       <section className="py-20" data-testid="programs-list">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div className="max-w-2xl mx-auto">
             {programs.map((program) => (
               <div
                 key={program.id}
@@ -86,7 +86,7 @@ const Programs = () => {
                   data-testid={`program-register-${program.type}`}
                   className="block w-full bg-[#00E055] text-[#0A1128] font-anton uppercase tracking-wider px-8 py-4 hover:bg-[#00c24a] transition-colors shadow-[4px_4px_0px_0px_#0A1128] text-center"
                 >
-                  Select Program
+                  Register Now
                 </a>
               </div>
             ))}
