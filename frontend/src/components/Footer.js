@@ -7,7 +7,7 @@ const Footer = () => {
             <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
               Contact Us
             </h3>
-            <p className="text-gray-300">Email: info@hockeyhonourable.com</p>
+            <p className="text-gray-300">Email: s.mashiane98@gmail.com</p>
             <p className="text-gray-300">Coach Fafa: 076 671 3244</p>
           </div>
 
