@@ -169,43 +169,26 @@ async def get_registration(registration_id: str):
 async def get_programs():
     programs = await db.programs.find({}, {"_id": 0}).to_list(1000)
     if not programs:
-        # Create default programs if none exist
-        default_programs = [
-            {
-                "id": str(uuid.uuid4()),
-                "title": "Monthly Training Program",
-                "description": "Perfect for beginners and intermediate players. Includes weekly training sessions, skill development, and friendly matches.",
-                "price": 150.00,
-                "duration": "1 Month",
-                "type": "monthly",
-                "features": [
-                    "4 Training sessions per week",
-                    "Professional coaching staff",
-                    "Access to academy facilities",
-                    "Team uniform included",
-                    "Progress tracking and reports"
-                ]
-            },
-            {
-                "id": str(uuid.uuid4()),
-                "title": "Annual Training Program",
-                "description": "Our comprehensive year-round program for serious players. Save 17% compared to monthly rates!",
-                "price": 1500.00,
-                "duration": "12 Months",
-                "type": "yearly",
-                "features": [
-                    "All monthly program benefits",
-                    "Tournament participation",
-                    "Advanced skill workshops",
-                    "Personalized training plans",
-                    "Free academy merchandise",
-                    "Priority event registration",
-                    "2 months free (compared to monthly)"
-                ]
-            }
-        ]
-        await db.programs.insert_many(default_programs)
-        programs = default_programs
+        # Create default program if none exist
+        default_program = {
+            "id": str(uuid.uuid4()),
+            "title": "Monthly Training Program",
+            "description": "Comprehensive training program for all skill levels. Includes professional coaching, skill development, and competitive match experience.",
+            "price": 800.00,
+            "duration": "1 Month",
+            "type": "monthly",
+            "features": [
+                "4 Training sessions per week",
+                "Professional coaching staff led by Coach Fafa",
+                "Access to academy facilities",
+                "Team uniform included",
+                "Progress tracking and reports",
+                "Tournament participation opportunities",
+                "Individual skill assessments"
+            ]
+        }
+        await db.programs.insert_one(default_program)
+        programs = [default_program]
     return programs
 
 @api_router.post("/programs", response_model=Program)
