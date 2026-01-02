@@ -107,6 +107,32 @@ class CheckoutRequest(BaseModel):
     package_type: str
     origin_url: str
 
+class AttendanceRecord(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    registration_id: str
+    child_name: str
+    date: str
+    status: str  # present, absent, late
+    notes: Optional[str] = None
+    created_at: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+class AttendanceCreate(BaseModel):
+    registration_id: str
+    child_name: str
+    date: str
+    status: str
+    notes: Optional[str] = None
+
+class AttendanceStats(BaseModel):
+    registration_id: str
+    child_name: str
+    total_sessions: int
+    present: int
+    absent: int
+    late: int
+    attendance_rate: float
+
 # Fixed packages
 PACKAGES = {
     "monthly": 150.00,
