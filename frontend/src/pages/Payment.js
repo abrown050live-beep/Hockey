@@ -181,12 +181,67 @@ const Payment = () => {
               disabled={loading}
               className="w-full bg-[#00E055] text-[#0A1128] font-anton uppercase tracking-wider px-8 py-4 hover:bg-[#00c24a] transition-colors shadow-[4px_4px_0px_0px_#0A1128] disabled:opacity-50 disabled:cursor-not-allowed"
             >
-              {loading ? "Processing..." : "Proceed to Payment"}
+              {loading ? "Processing..." : "Pay with Card (Stripe)"}
             </button>
 
             <p className="text-center text-sm text-gray-500 mt-4">
               Secure payment powered by Stripe
             </p>
+          </div>
+
+          <div className="bg-white border-2 border-black p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)]">
+            <div className="flex items-center justify-center mb-6">
+              <div className="flex-1 border-t-2 border-gray-300"></div>
+              <span className="px-4 text-gray-500 font-anton uppercase text-sm">
+                Or Pay via Bank Transfer
+              </span>
+              <div className="flex-1 border-t-2 border-gray-300"></div>
+            </div>
+
+            <h2 className="text-2xl font-anton uppercase mb-6 text-center">
+              Banking Details
+            </h2>
+
+            <div className="bg-gray-50 border-2 border-gray-200 p-6 mb-6" data-testid="banking-details">
+              <div className="space-y-4">
+                <div className="flex justify-between py-2 border-b border-gray-300">
+                  <span className="font-medium">Bank:</span>
+                  <span className="text-right">FNB</span>
+                </div>
+                <div className="flex justify-between py-2 border-b border-gray-300">
+                  <span className="font-medium">Account Holder:</span>
+                  <span className="text-right">Siyabonga Fafa Mashiane</span>
+                </div>
+                <div className="flex justify-between py-2 border-b border-gray-300">
+                  <span className="font-medium">Account Number:</span>
+                  <span className="text-right font-anton text-lg">62231499824</span>
+                </div>
+                <div className="flex justify-between py-2">
+                  <span className="font-medium">Account Type:</span>
+                  <span className="text-right">Savings Account</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="bg-[#00E055]/10 border-2 border-[#00E055] p-6">
+              <h3 className="font-anton uppercase text-lg mb-3 text-[#0A1128]">
+                Important: Payment Reference
+              </h3>
+              <p className="text-sm text-gray-700 mb-3">
+                When making your payment, please use the following reference format:
+              </p>
+              <div className="bg-white border border-gray-300 p-4 mb-3">
+                <p className="font-medium text-center">
+                  Child's Name, Surname and Month
+                </p>
+              </div>
+              <p className="text-sm text-gray-600">
+                <strong>Example:</strong> Alice Johnson January
+              </p>
+              <p className="text-xs text-gray-500 mt-4">
+                After making the payment, please contact Coach Fafa on 076 671 3244 to confirm your payment.
+              </p>
+            </div>
           </div>
         </div>
       </section>
