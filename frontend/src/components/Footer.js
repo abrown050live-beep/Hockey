@@ -31,6 +31,14 @@ const Footer = () => {
         </div>
 
         <div className="mt-8 pt-8 border-t border-[#00E055]/20 text-center">
+          <div className="mb-4">
+            <Link 
+              to="/install-guide" 
+              className="inline-block bg-[#00E055] text-[#0A1128] font-anton uppercase text-sm px-6 py-3 hover:bg-[#00c24a] transition-colors shadow-[4px_4px_0px_0px_rgba(0,224,85,0.3)]"
+            >
+              📱 Add to Phone Home Screen
+            </Link>
+          </div>
           <p className="text-gray-400">
             © 2024 Thee Honourable Hockey Academy. All rights reserved.
           </p>
