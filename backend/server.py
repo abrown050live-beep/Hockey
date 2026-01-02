@@ -170,26 +170,45 @@ async def get_registration(registration_id: str):
 async def get_programs():
     programs = await db.programs.find({}, {"_id": 0}).to_list(1000)
     if not programs:
-        # Create default program if none exist
-        default_program = {
-            "id": str(uuid.uuid4()),
-            "title": "Monthly Training Program",
-            "description": "Comprehensive training program for all skill levels. Includes professional coaching, skill development, and competitive match experience.",
-            "price": 800.00,
-            "duration": "1 Month",
-            "type": "monthly",
-            "features": [
-                "4 Training sessions per week",
-                "Professional coaching staff led by Coach Fafa",
-                "Access to academy facilities",
-                "Team uniform included",
-                "Progress tracking and reports",
-                "Tournament participation opportunities",
-                "Individual skill assessments"
-            ]
-        }
-        await db.programs.insert_one(default_program)
-        programs = [default_program]
+        # Create default programs if none exist
+        default_programs = [
+            {
+                "id": str(uuid.uuid4()),
+                "title": "Group Training Program",
+                "description": "Group training sessions perfect for team development and social learning. Train alongside other aspiring players in a motivating environment.",
+                "price": 650.00,
+                "duration": "1 Month",
+                "type": "group",
+                "features": [
+                    "2 Training sessions per week",
+                    "Professional coaching staff led by Coach Fafa",
+                    "Access to academy facilities",
+                    "Progress tracking and reports",
+                    "Tournament participation opportunities",
+                    "Individual skill assessments",
+                    "Group dynamics and teamwork focus"
+                ]
+            },
+            {
+                "id": str(uuid.uuid4()),
+                "title": "One-on-One Training Program",
+                "description": "Personalized individual training for focused skill development. Get dedicated attention from Coach Fafa to accelerate your progress.",
+                "price": 850.00,
+                "duration": "1 Month",
+                "type": "one_on_one",
+                "features": [
+                    "2 Private training sessions per week",
+                    "Personal coaching from Coach Fafa",
+                    "Customized training plans",
+                    "Detailed progress tracking and feedback",
+                    "Video analysis of technique",
+                    "Flexible scheduling",
+                    "Accelerated skill development"
+                ]
+            }
+        ]
+        await db.programs.insert_many(default_programs)
+        programs = default_programs
     return programs
 
 @api_router.post("/programs", response_model=Program)
