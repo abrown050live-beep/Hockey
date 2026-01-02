@@ -201,8 +201,6 @@ async def get_programs():
                     "Personal coaching from Coach Fafa",
                     "Customized training plans",
                     "Detailed progress tracking and feedback",
-                    "Video analysis of technique",
-                    "Flexible scheduling",
                     "Accelerated skill development"
                 ]
             }
