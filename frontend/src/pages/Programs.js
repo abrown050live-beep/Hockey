@@ -49,6 +49,20 @@ const Programs = () => {
 
       <section className="py-20" data-testid="programs-list">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          {/* Annual Registration Fee Banner */}
+          <div className="bg-[#00E055] text-[#0A1128] border-2 border-black p-6 mb-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)] max-w-4xl mx-auto">
+            <div className="text-center">
+              <h3 className="text-2xl font-anton uppercase mb-2">Annual Registration Fee</h3>
+              <p className="text-lg">
+                <strong>R250.00 per year</strong> - Covers registration, administration and insurance
+              </p>
+              <p className="text-sm mt-2">
+                Plus monthly training fees below
+              </p>
+            </div>
+          </div>
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {programs.map((program) => (
               <div
