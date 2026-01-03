@@ -55,7 +55,7 @@ const Programs = () => {
             <div className="text-center">
               <h3 className="text-2xl font-anton uppercase mb-2">Annual Registration Fee</h3>
               <p className="text-lg">
-                <strong>R250.00 per year</strong> - Covers registration, administration and insurance
+                <strong>R250.00 per year</strong> - Covers registration and administration
               </p>
               <p className="text-sm mt-2">
                 Plus monthly training fees below
