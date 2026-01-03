@@ -489,6 +489,17 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+@app.on_event("startup")
+async def startup_db_client():
+    try:
+        # Test MongoDB connection
+        await client.admin.command('ping')
+        logger.info("Successfully connected to MongoDB")
+    except Exception as e:
+        logger.error(f"Failed to connect to MongoDB: {str(e)}")
+        # Don't raise - let the app start anyway
+        # The connection might work later or after retry
+
 @app.on_event("shutdown")
 async def shutdown_db_client():
     client.close()
