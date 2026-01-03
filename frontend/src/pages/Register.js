@@ -91,7 +91,7 @@ const Register = () => {
                   <strong>One-time annual registration fee:</strong> R250.00
                 </p>
                 <p className="text-sm">
-                  This covers registration, administration, and insurance for the year.
+                  This covers registration and administration for the year.
                 </p>
               </div>
               <div className="text-right">
