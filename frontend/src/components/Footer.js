@@ -25,8 +25,8 @@ const Footer = () => {
             <h3 className="text-xl font-anton uppercase tracking-wider mb-4 text-[#00E055]">
               Hours
             </h3>
-            <p className="text-gray-300">Mon - Fri: 3:00 PM - 8:00 PM</p>
-            <p className="text-gray-300">Sat - Sun: 9:00 AM - 5:00 PM</p>
+            <p className="text-gray-300">Training Times: TBA</p>
+            <p className="text-gray-300">Contact Coach Fafa for schedule</p>
           </div>
         </div>
 
