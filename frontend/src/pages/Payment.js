@@ -86,7 +86,7 @@ const Payment = () => {
               <div>
                 <h3 className="text-xl font-anton uppercase mb-2">Annual Registration Fee</h3>
                 <p className="text-sm">
-                  <strong>R250.00</strong> - Covers registration, admin & insurance for the year
+                  <strong>R250.00</strong> - Covers registration and administration for the year
                 </p>
               </div>
               <div className="text-3xl font-anton">R250</div>
