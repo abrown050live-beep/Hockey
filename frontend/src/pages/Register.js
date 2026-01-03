@@ -81,6 +81,26 @@ const Register = () => {
 
       <section className="py-20" data-testid="register-form-section">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          {/* Annual Registration Fee Notice */}
+          <div className="bg-[#00E055] text-[#0A1128] border-2 border-black p-6 mb-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)]">
+            <h2 className="text-2xl font-anton uppercase mb-3">Annual Registration Fee</h2>
+            <div className="flex items-center justify-between">
+              <div>
+                <p className="text-lg mb-2">
+                  <strong>One-time annual registration fee:</strong> R250.00
+                </p>
+                <p className="text-sm">
+                  This covers registration, administration, and insurance for the year.
+                </p>
+              </div>
+              <div className="text-right">
+                <div className="text-4xl font-anton">R250</div>
+                <div className="text-sm">per year</div>
+              </div>
+            </div>
+          </div>
+
           <form
             onSubmit={handleSubmit}
             data-testid="registration-form"
