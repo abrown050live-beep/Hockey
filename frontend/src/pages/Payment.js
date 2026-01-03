@@ -231,9 +231,28 @@ const Payment = () => {
               <p className="text-sm text-gray-600 mb-3">
                 <strong>Example:</strong> Alice Johnson January
               </p>
-              <p className="text-sm text-gray-600 mb-3">
-                <strong>Amount to Pay:</strong> {selectedPackage === "group" ? "R500.00" : "R700.00"}
-              </p>
+              
+              <div className="bg-white border-2 border-black p-4 mb-3">
+                <h4 className="font-anton uppercase mb-2">Payment Breakdown:</h4>
+                <div className="space-y-1 text-sm">
+                  <div className="flex justify-between">
+                    <span>Annual Registration Fee:</span>
+                    <span className="font-medium">R250.00</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>Monthly Training ({selectedPackage === "group" ? "Group" : "One-on-One"}):</span>
+                    <span className="font-medium">{selectedPackage === "group" ? "R500.00" : "R700.00"}</span>
+                  </div>
+                  <div className="border-t-2 border-black pt-2 mt-2 flex justify-between font-anton text-lg">
+                    <span>TOTAL FIRST PAYMENT:</span>
+                    <span className="text-[#00E055]">{selectedPackage === "group" ? "R750.00" : "R950.00"}</span>
+                  </div>
+                </div>
+                <p className="text-xs text-gray-500 mt-3">
+                  *From month 2 onwards, only pay monthly training fee ({selectedPackage === "group" ? "R500" : "R700"})
+                </p>
+              </div>
+              
               <p className="text-xs text-gray-500 mt-4">
                 After making the payment, please Whatsapp the pop to Coach Fafa on 076 671 3244.
               </p>
