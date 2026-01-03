@@ -176,7 +176,7 @@ async def get_programs():
                 "id": str(uuid.uuid4()),
                 "title": "Group Training Program",
                 "description": "Group training sessions perfect for team development and social learning. Train alongside other aspiring players in a motivating environment.",
-                "price": 650.00,
+                "price": 500.00,
                 "duration": "1 Month",
                 "type": "group",
                 "features": [
@@ -186,14 +186,15 @@ async def get_programs():
                     "Progress tracking and reports",
                     "Tournament participation opportunities",
                     "Individual skill assessments",
-                    "Group dynamics and teamwork focus"
+                    "Group dynamics and teamwork focus",
+                    "Training times: TBA"
                 ]
             },
             {
                 "id": str(uuid.uuid4()),
                 "title": "One-on-One Training Program",
                 "description": "Personalized individual training for focused skill development. Get dedicated attention from Coach Fafa to accelerate your progress.",
-                "price": 850.00,
+                "price": 700.00,
                 "duration": "1 Month",
                 "type": "one_on_one",
                 "features": [
@@ -201,7 +202,8 @@ async def get_programs():
                     "Personal coaching from Coach Fafa",
                     "Customized training plans",
                     "Detailed progress tracking and feedback",
-                    "Accelerated skill development"
+                    "Accelerated skill development",
+                    "Training times: TBA"
                 ]
             }
         ]
