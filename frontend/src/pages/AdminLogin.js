@@ -102,6 +102,15 @@ const AdminLogin = () => {
               Password: <strong>admin123</strong>
             </p>
           </div>
+
+          <div className="mt-4 text-center">
+            <Link
+              to="/admin/tutorial"
+              className="text-sm text-[#00E055] hover:underline"
+            >
+              📖 Need help? View Admin Tutorial
+            </Link>
+          </div>
         </div>
       </div>
     </div>
