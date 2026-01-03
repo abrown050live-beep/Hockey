@@ -151,6 +151,23 @@ PACKAGES = {
 async def root():
     return {"message": "Hockey Academy API"}
 
+@api_router.get("/health")
+async def health_check():
+    try:
+        # Test MongoDB connection
+        await client.admin.command('ping')
+        return {
+            "status": "healthy",
+            "database": "connected",
+            "message": "All systems operational"
+        }
+    except Exception as e:
+        return {
+            "status": "degraded",
+            "database": "disconnected",
+            "message": str(e)
+        }
+
 # Registration endpoints
 @api_router.post("/registrations", response_model=Registration)
 async def create_registration(registration: RegistrationCreate):
