@@ -72,7 +72,7 @@ const Payment = () => {
             Complete Payment
           </h1>
           <p className="text-lg sm:text-xl max-w-2xl">
-            Select your training program and make payment via bank transfer.
+            Select your training program and choose your payment method.
           </p>
         </div>
       </section>
@@ -174,9 +174,30 @@ const Payment = () => {
                 </div>
               )}
             </div>
+
+            <button
+              onClick={handlePayment}
+              data-testid="proceed-payment-button"
+              disabled={loading}
+              className="w-full bg-[#00E055] text-[#0A1128] font-anton uppercase tracking-wider px-8 py-4 hover:bg-[#00c24a] transition-colors shadow-[4px_4px_0px_0px_#0A1128] disabled:opacity-50 disabled:cursor-not-allowed"
+            >
+              {loading ? "Processing..." : "Pay with Card (Stripe)"}
+            </button>
+
+            <p className="text-center text-sm text-gray-500 mt-4">
+              Secure payment powered by Stripe
+            </p>
           </div>
 
           <div className="bg-white border-2 border-black p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)]">
+            <div className="flex items-center justify-center mb-6">
+              <div className="flex-1 border-t-2 border-gray-300"></div>
+              <span className="px-4 text-gray-500 font-anton uppercase text-sm">
+                Or Pay via Bank Transfer
+              </span>
+              <div className="flex-1 border-t-2 border-gray-300"></div>
+            </div>
+
             <h2 className="text-2xl font-anton uppercase mb-6 text-center">
               Banking Details
             </h2>
