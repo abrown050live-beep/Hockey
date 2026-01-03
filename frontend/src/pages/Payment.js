@@ -79,6 +79,20 @@ const Payment = () => {
 
       <section className="py-20" data-testid="payment-options">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          {/* Annual Registration Fee Info */}
+          <div className="bg-[#00E055] text-[#0A1128] border-2 border-black p-6 mb-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)]">
+            <div className="flex items-center justify-between">
+              <div>
+                <h3 className="text-xl font-anton uppercase mb-2">Annual Registration Fee</h3>
+                <p className="text-sm">
+                  <strong>R250.00</strong> - Covers registration, admin & insurance for the year
+                </p>
+              </div>
+              <div className="text-3xl font-anton">R250</div>
+            </div>
+          </div>
+
           <div className="bg-white border-2 border-black p-8 shadow-[8px_8px_0px_0px_rgba(0,0,0,0.1)] mb-8">
             <h2 className="text-2xl font-anton uppercase mb-6">Select Training Program</h2>
 
