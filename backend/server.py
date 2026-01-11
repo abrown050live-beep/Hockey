@@ -41,6 +41,8 @@ class ChildInfo(BaseModel):
     age: int
     id_number: str
     medical_info: str
+    preferred_position: str
+    school: str
 
 class RegistrationCreate(BaseModel):
     parent_name: str
