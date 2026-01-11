@@ -192,6 +192,12 @@ const AdminDashboard = () => {
                           <strong>ID:</strong> {reg.child.id_number}
                         </p>
                         <p>
+                          <strong>School:</strong> {reg.child.school || "N/A"}
+                        </p>
+                        <p>
+                          <strong>Position:</strong> {reg.child.preferred_position || "N/A"}
+                        </p>
+                        <p>
                           <strong>Medical:</strong> {reg.child.medical_info}
                         </p>
                       </div>
