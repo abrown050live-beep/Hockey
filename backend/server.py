@@ -28,7 +28,7 @@ client = AsyncIOMotorClient(
 db = client[os.environ['DB_NAME']]
 
 # Stripe
-stripe_api_key = os.environ['STRIPE_API_KEY']
+stripe_api_key = os.environ.get('STRIPE_API_KEY', '')
 
 # Create the main app
 app = FastAPI()
