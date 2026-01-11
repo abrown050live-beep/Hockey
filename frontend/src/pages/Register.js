@@ -252,6 +252,49 @@ const Register = () => {
               </div>
             </div>
 
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+              <div>
+                <label className="block text-sm font-medium mb-2" htmlFor="child_school">
+                  School Attending *
+                </label>
+                <input
+                  type="text"
+                  id="child_school"
+                  name="child_school"
+                  data-testid="child-school-input"
+                  required
+                  placeholder="Enter school name"
+                  value={formData.child_school}
+                  onChange={handleChange}
+                  className="input-field"
+                />
+              </div>
+              <div>
+                <label className="block text-sm font-medium mb-2" htmlFor="child_preferred_position">
+                  Preferred Position *
+                </label>
+                <select
+                  id="child_preferred_position"
+                  name="child_preferred_position"
+                  data-testid="child-position-input"
+                  required
+                  value={formData.child_preferred_position}
+                  onChange={handleChange}
+                  className="input-field"
+                >
+                  <option value="">Select a position</option>
+                  <option value="Goalkeeper">Goalkeeper</option>
+                  <option value="Fullback">Fullback (Defender)</option>
+                  <option value="Halfback">Halfback (Midfielder)</option>
+                  <option value="Inner">Inner (Inside Forward)</option>
+                  <option value="Wing">Wing (Outside Forward)</option>
+                  <option value="Centre Forward">Centre Forward (Striker)</option>
+                  <option value="Sweeper">Sweeper</option>
+                  <option value="Not Sure">Not Sure Yet</option>
+                </select>
+              </div>
+            </div>
+
             <div className="mb-8">
               <label className="block text-sm font-medium mb-2" htmlFor="child_medical_info">
                 Medical Information *
