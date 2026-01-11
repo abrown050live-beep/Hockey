@@ -46,6 +46,8 @@ const Register = () => {
           age: parseInt(formData.child_age),
           id_number: formData.child_id_number,
           medical_info: formData.child_medical_info,
+          preferred_position: formData.child_preferred_position,
+          school: formData.child_school,
         },
       };
 
