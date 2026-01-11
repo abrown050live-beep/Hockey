@@ -165,6 +165,12 @@ const Attendance = () => {
                         {reg.child.name} {reg.child.surname}
                       </p>
                       <p className="text-sm text-gray-500">Age: {reg.child.age}</p>
+                      {reg.child.school && (
+                        <p className="text-sm text-gray-500">School: {reg.child.school}</p>
+                      )}
+                      {reg.child.preferred_position && (
+                        <p className="text-sm text-[#00E055]">Position: {reg.child.preferred_position}</p>
+                      )}
                     </button>
                   ))}
                 </div>
