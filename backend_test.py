@@ -69,15 +69,17 @@ class HockeyAcademyAPITester:
         try:
             test_data = {
                 "parent_name": "John",
-                "parent_surname": "Doe",
-                "parent_email": "john.doe@test.com",
-                "parent_phone": "+27123456789",
+                "parent_surname": "Smith",
+                "parent_email": "john.smith@test.com",
+                "parent_phone": "0761234567",
                 "child": {
-                    "name": "Jane",
-                    "surname": "Doe",
+                    "name": "Michael",
+                    "surname": "Smith",
                     "age": 12,
                     "id_number": "1234567890123",
-                    "medical_info": "No known allergies"
+                    "medical_info": "No known allergies",
+                    "preferred_position": "Goalkeeper",
+                    "school": "Piet Retief High School"
                 }
             }
             
