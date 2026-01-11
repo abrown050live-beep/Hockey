@@ -1,73 +1,67 @@
 {
-  "total_tests": 11,
-  "passed_tests": 11,
-  "success_rate": 100.0,
+  "total_tests": 10,
+  "passed_tests": 9,
+  "success_rate": 90.0,
   "results": [
     {
       "test": "API Root",
       "success": true,
       "details": "Status: 200, Response: {'message': 'Hockey Academy API'}",
-      "timestamp": "2026-01-02T05:52:21.792144"
+      "timestamp": "2026-01-11T14:20:56.503738"
     },
     {
       "test": "Programs Endpoint",
       "success": true,
-      "details": "Status: 200, Programs count: 2, Has monthly: True, Has yearly: True",
-      "timestamp": "2026-01-02T05:52:21.860153"
+      "details": "Status: 200, Programs count: 4, Has monthly: False, Has yearly: False",
+      "timestamp": "2026-01-11T14:20:56.537171"
     },
     {
       "test": "Registration Create",
       "success": true,
-      "details": "Status: 200, Registration ID: 753fafa6-5b87-43f1-9c94-241e78191950",
-      "timestamp": "2026-01-02T05:52:21.950902"
+      "details": "Status: 200, Registration ID: ce71f981-6a1f-46dc-b555-eed1c2e03859",
+      "timestamp": "2026-01-11T14:20:56.575110"
     },
     {
       "test": "Registration Get",
       "success": true,
-      "details": "Status: 200, Parent: John Doe",
-      "timestamp": "2026-01-02T05:52:22.010389"
+      "details": "Status: 200, Parent: John Smith",
+      "timestamp": "2026-01-11T14:20:56.612668"
     },
     {
       "test": "Registrations List",
       "success": true,
-      "details": "Status: 200, Count: 1",
-      "timestamp": "2026-01-02T05:52:22.064770"
+      "details": "Status: 200, Count: 2",
+      "timestamp": "2026-01-11T14:20:56.688344"
     },
     {
       "test": "Admin Login",
       "success": true,
       "details": "Status: 200, Token received: True",
-      "timestamp": "2026-01-02T05:52:22.423580"
+      "timestamp": "2026-01-11T14:20:56.966204"
     },
     {
       "test": "Gallery Get",
       "success": true,
       "details": "Status: 200, Photos count: 0",
-      "timestamp": "2026-01-02T05:52:22.476014"
+      "timestamp": "2026-01-11T14:20:57.000231"
     },
     {
       "test": "Gallery Add Photo",
       "success": true,
-      "details": "Status: 200, Photo ID: 72a9f10a-ec84-48c0-8730-74656de7fd2f",
-      "timestamp": "2026-01-02T05:52:22.561906"
+      "details": "Status: 200, Photo ID: 81bead78-e9a3-4d60-86d9-7eb76400dca7",
+      "timestamp": "2026-01-11T14:20:57.102177"
     },
     {
       "test": "Gallery Delete Photo",
       "success": true,
       "details": "Status: 200",
-      "timestamp": "2026-01-02T05:52:22.633235"
+      "timestamp": "2026-01-11T14:20:57.138365"
     },
     {
       "test": "Payment Checkout Session",
-      "success": true,
-      "details": "Status: 200, Session ID: cs_test_a1pzwAIM0r3OMMA5HAaxVDro6r7AhCk3R0GFPfgiushs2nlEHtezGPG5sr",
-      "timestamp": "2026-01-02T05:52:23.548790"
-    },
-    {
-      "test": "Payment Status Check",
-      "success": true,
-      "details": "Status: 200, Payment status: unpaid",
-      "timestamp": "2026-01-02T05:52:23.809431"
+      "success": false,
+      "details": "Status: 400",
+      "timestamp": "2026-01-11T14:20:57.170235"
     }
   ]
 }
