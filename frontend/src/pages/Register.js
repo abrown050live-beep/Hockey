@@ -19,6 +19,8 @@ const Register = () => {
     child_age: "",
     child_id_number: "",
     child_medical_info: "",
+    child_preferred_position: "",
+    child_school: "",
   });
 
   const handleChange = (e) => {
